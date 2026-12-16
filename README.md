@@ -17,19 +17,18 @@
 
 ---
 
+### 📊 Live Developer Dashboard
+
+<div align="center">
+  <img src="./stats.svg" alt="Developer Metrics & Stack" width="100%" />
+</div>
+
+---
+
 ### ⚡ About Me — `MH.OS`
 
 ```typescript
-interface Developer {
-  name: string;
-  handle: string;
-  location: string;
-  specialties: string[];
-  currentlyBuilding: string;
-}
-
-const hassan: Developer = {
-  name: "Muhammad Hassan",
+const muhammadHassan = {
   handle: "@MHassanaABCD",
   location: "Tando Allahyar, Sindh, Pakistan 🇵🇰",
   specialties: [
@@ -37,7 +36,8 @@ const hassan: Developer = {
     "🐍 Python 3D Visualizations & Automation (PyVista / NumPy)",
     "🌐 Interactive Front-End Web Apps & Print Studios"
   ],
-  currentlyBuilding: "Next-Gen Web3 DApps & Automated Print Engines"
+  currentlyBuilding: "Next-Gen Web3 DApps & Automated Print Engines",
+  openToWork: true
 };
 ```
 
