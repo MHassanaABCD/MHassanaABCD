@@ -6,11 +6,12 @@
 
 <div align="center">
 
-[![Portfolio](https://shields.io🌐_Live_Portfolio-MH.OS-0284c7?style=for-the-badge)](https://github.io)
-[![WhatsApp](https://shields.io)](https://wa.me)
-[![daily.dev](https://shields.io)](https://daily.dev)
-[![X](https://shields.io)](https://x.com)
-[![Telegram](https://shields.io)](https://t.me)
+🌐 **[Live Portfolio (MH.OS)](https://github.io)** &nbsp;|&nbsp;
+💬 **[WhatsApp](https://wa.me)** &nbsp;|&nbsp;
+📰 **[daily.dev](https://daily.dev)** &nbsp;|&nbsp;
+✖️ **[X (Twitter)](https://x.com)** &nbsp;|&nbsp;
+✈️ **[Telegram](https://t.me)** &nbsp;|&nbsp;
+📧 **[Email](mailto:hassan@example.com)**
 
 </div>
 
@@ -74,11 +75,3 @@ const hassan: Developer = {
     </td>
   </tr>
 </table>
-
----
-
-### 🐍 Contribution Snake Animation
-
-<div align="center">
-  <img src="https://githubusercontent.com" alt="Snake Animation" width="100%" />
-</div>
