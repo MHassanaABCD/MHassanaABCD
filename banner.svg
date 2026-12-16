@@ -1,60 +1,63 @@
-<svg width="1000" height="260" viewBox="0 0 1000 260" xmlns="http://w3.org">
+<svg width="1000" height="280" viewBox="0 0 1000 280" xmlns="http://w3.org">
   <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#050811"/>
-      <stop offset="50%" stop-color="#06285c"/>
-      <stop offset="100%" stop-color="#0d9488"/>
+      <stop offset="55%" stop-color="#0b1938"/>
+      <stop offset="100%" stop-color="#064e3b"/>
     </linearGradient>
-    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#facc15"/>
-      <stop offset="100%" stop-color="#38bdf8"/>
+    <linearGradient id="neonLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#facc15"/>
+      <stop offset="100%" stop-color="#10b981"/>
     </linearGradient>
   </defs>
 
-  <!-- Main Card Background -->
-  <rect width="1000" height="260" rx="18" fill="url(#bg)"/>
-  <rect x="4" y="4" width="992" height="252" rx="15" fill="none" stroke="url(#gold)" stroke-width="2.5" stroke-opacity="0.75"/>
+  <!-- Main Dark Glass Card -->
+  <rect width="1000" height="280" rx="20" fill="url(#bgGrad)"/>
+  <rect x="3" y="3" width="994" height="274" rx="18" fill="none" stroke="url(#neonLine)" stroke-width="3"/>
 
-  <!-- Decorative Tech Circles -->
-  <circle cx="910" cy="55" r="70" fill="#38bdf8" fill-opacity="0.08"/>
-  <circle cx="945" cy="195" r="95" fill="#facc15" fill-opacity="0.08"/>
-  <circle cx="70" cy="220" r="55" fill="#10b981" fill-opacity="0.1"/>
+  <!-- Subtle Grid & Glow Orbs -->
+  <circle cx="880" cy="70" r="95" fill="#38bdf8" fill-opacity="0.09"/>
+  <circle cx="920" cy="210" r="110" fill="#10b981" fill-opacity="0.09"/>
+  <circle cx="110" cy="240" r="70" fill="#facc15" fill-opacity="0.07"/>
 
-  <!-- Top Status Pill -->
-  <rect x="48" y="34" width="295" height="28" rx="14" fill="#0f172a" stroke="#38bdf8" stroke-width="1"/>
-  <circle cx="66" cy="48" r="5" fill="#10b981"/>
-  <text x="80" y="53" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" letter-spacing="0.5">SYSTEM ONLINE • OPEN TO WORK</text>
+  <!-- Live Status Badge -->
+  <rect x="45" y="32" width="335" height="30" rx="15" fill="#0f172a" stroke="#10b981" stroke-width="1.5"/>
+  <circle cx="66" cy="47" r="6" fill="#10b981">
+    <animate attributeName="opacity" values="1;0.2;1" dur="1.6s" repeatCount="indefinite"/>
+  </circle>
+  <text x="82" y="52" fill="#10b981" font-family="Consolas, monospace" font-size="13" font-weight="bold">MH.OS ONLINE • OPEN FOR WEB3 &amp; DEV</text>
 
-  <!-- Main Name -->
-  <text x="48" y="116" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="48" font-weight="900" letter-spacing="1">MUHAMMAD HASSAN</text>
+  <!-- Main Heading -->
+  <text x="45" y="122" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="52" font-weight="900" letter-spacing="1.5">MUHAMMAD HASSAN</text>
 
-  <!-- Subtitle Roles -->
-  <text x="48" y="156" fill="#facc15" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="700">Front-End Web Developer   •   Python Developer   •   Blockchain &amp; Solidity Dev</text>
+  <!-- Tagline -->
+  <text x="45" y="162" fill="#facc15" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700">Blockchain &amp; Solidity Developer  •  Python 3D &amp; Automation  •  Front-End Architect</text>
 
-  <!-- Tech Pills Row -->
-  <g font-family="Consolas, monospace" font-size="13" font-weight="bold">
-    <rect x="48" y="185" width="84" height="30" rx="7" fill="#0f172a" stroke="#38bdf8"/>
-    <text x="90" y="205" fill="#ffffff" text-anchor="middle">HTML5</text>
+  <!-- Tech Stack Pills -->
+  <g font-family="Consolas, monospace" font-size="13.5" font-weight="bold">
+    <rect x="45" y="196" width="108" height="34" rx="8" fill="#0f172a" stroke="#facc15" stroke-width="1.5"/>
+    <text x="99" y="218" fill="#facc15" text-anchor="middle">Solidity</text>
 
-    <rect x="142" y="185" width="76" height="30" rx="7" fill="#0f172a" stroke="#38bdf8"/>
-    <text x="180" y="205" fill="#ffffff" text-anchor="middle">CSS3</text>
+    <rect x="165" y="196" width="96" height="34" rx="8" fill="#0f172a" stroke="#10b981" stroke-width="1.5"/>
+    <text x="213" y="218" fill="#10b981" text-anchor="middle">Python</text>
 
-    <rect x="228" y="185" width="115" height="30" rx="7" fill="#0f172a" stroke="#facc15"/>
-    <text x="285" y="205" fill="#facc15" text-anchor="middle">JavaScript</text>
+    <rect x="273" y="196" width="122" height="34" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5"/>
+    <text x="334" y="218" fill="#38bdf8" text-anchor="middle">JavaScript</text>
 
-    <rect x="353" y="185" width="84" height="30" rx="7" fill="#0f172a" stroke="#38bdf8"/>
-    <text x="395" y="205" fill="#ffffff" text-anchor="middle">React</text>
+    <rect x="407" y="196" width="88" height="34" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5"/>
+    <text x="451" y="218" fill="#ffffff" text-anchor="middle">React</text>
 
-    <rect x="447" y="185" width="90" height="30" rx="7" fill="#0f172a" stroke="#10b981"/>
-    <text x="492" y="205" fill="#10b981" text-anchor="middle">Python</text>
+    <rect x="507" y="196" width="92" height="34" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5"/>
+    <text x="553" y="218" fill="#ffffff" text-anchor="middle">HTML5</text>
 
-    <rect x="547" y="185" width="102" height="30" rx="7" fill="#0f172a" stroke="#facc15"/>
-    <text x="598" y="205" fill="#facc15" text-anchor="middle">Solidity</text>
+    <rect x="611" y="196" width="84" height="34" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5"/>
+    <text x="653" y="218" fill="#ffffff" text-anchor="middle">CSS3</text>
 
-    <rect x="659" y="185" width="90" height="30" rx="7" fill="#0f172a" stroke="#38bdf8"/>
-    <text x="704" y="205" fill="#ffffff" text-anchor="middle">Web3</text>
+    <rect x="707" y="196" width="102" height="34" rx="8" fill="#0f172a" stroke="#facc15" stroke-width="1.5"/>
+    <text x="758" y="218" fill="#facc15" text-anchor="middle">Web3.js</text>
 
-    <rect x="759" y="185" width="115" height="30" rx="7" fill="#0f172a" stroke="#10b981"/>
-    <text x="816" y="205" fill="#10b981" text-anchor="middle">Git &amp; GitHub</text>
+    <rect x="821" y="196" width="124" height="34" rx="8" fill="#0f172a" stroke="#10b981" stroke-width="1.5"/>
+    <text x="883" y="218" fill="#10b981" text-anchor="middle">PyVista 3D</text>
   </g>
 </svg>
