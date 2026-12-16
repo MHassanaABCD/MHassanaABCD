@@ -1,0 +1,66 @@
+<svg width="1000" height="210" viewBox="0 0 1000 210" xmlns="http://w3.org">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="100%" stop-color="#111c33"/>
+    </linearGradient>
+    <linearGradient id="barSol" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#facc15"/>
+      <stop offset="100%" stop-color="#eab308"/>
+    </linearGradient>
+    <linearGradient id="barPy" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="barJs" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Left Card: Developer Metrics -->
+  <rect x="0" y="0" width="488" height="210" rx="16" fill="url(#cardBg)" stroke="#26354f" stroke-width="2"/>
+  <text x="26" y="38" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="bold">⚡ MH.OS DEVELOPER METRICS</text>
+
+  <g font-family="Consolas, monospace" font-size="14">
+    <text x="26" y="76" fill="#94a3b8">⭐ Featured Repositories:</text>
+    <text x="455" y="76" fill="#facc15" font-weight="bold" text-anchor="end">10+ Public</text>
+
+    <text x="26" y="108" fill="#94a3b8">🔥 Core Domains:</text>
+    <text x="455" y="108" fill="#10b981" font-weight="bold" text-anchor="end">Web3 • Python • UI</text>
+
+    <text x="26" y="140" fill="#94a3b8">🚀 Live Production Apps:</text>
+    <text x="455" y="140" fill="#38bdf8" font-weight="bold" text-anchor="end">4 Deployed</text>
+
+    <text x="26" y="172" fill="#94a3b8">📍 Base Station:</text>
+    <text x="455" y="172" fill="#ffffff" font-weight="bold" text-anchor="end">Tando Allahyar, PK</text>
+  </g>
+
+  <!-- Right Card: Primary Tech Stack Progress -->
+  <rect x="512" y="0" width="488" height="210" rx="16" fill="url(#cardBg)" stroke="#26354f" stroke-width="2"/>
+  <text x="538" y="38" fill="#facc15" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="bold">📊 PRIMARY STACK DISTRIBUTION</text>
+
+  <!-- Bar 1: JavaScript / Web -->
+  <text x="538" y="72" fill="#e2e8f0" font-family="Consolas, monospace" font-size="13" font-weight="bold">JavaScript / HTML5 / CSS3</text>
+  <text x="972" y="72" fill="#38bdf8" font-family="Consolas, monospace" font-size="13" font-weight="bold" text-anchor="end">45%</text>
+  <rect x="538" y="80" width="434" height="10" rx="5" fill="#1e293b"/>
+  <rect x="538" y="80" width="195" height="10" rx="5" fill="url(#barJs)">
+    <animate attributeName="width" from="0" to="195" dur="1.2s" fill="freeze"/>
+  </rect>
+
+  <!-- Bar 2: Python -->
+  <text x="538" y="118" fill="#e2e8f0" font-family="Consolas, monospace" font-size="13" font-weight="bold">Python (3D PyVista &amp; Bots)</text>
+  <text x="972" y="118" fill="#10b981" font-family="Consolas, monospace" font-size="13" font-weight="bold" text-anchor="end">30%</text>
+  <rect x="538" y="126" width="434" height="10" rx="5" fill="#1e293b"/>
+  <rect x="538" y="126" width="130" height="10" rx="5" fill="url(#barPy)">
+    <animate attributeName="width" from="0" to="130" dur="1.4s" fill="freeze"/>
+  </rect>
+
+  <!-- Bar 3: Solidity -->
+  <text x="538" y="164" fill="#e2e8f0" font-family="Consolas, monospace" font-size="13" font-weight="bold">Solidity &amp; Web3 Contracts</text>
+  <text x="972" y="164" fill="#facc15" font-family="Consolas, monospace" font-size="13" font-weight="bold" text-anchor="end">25%</text>
+  <rect x="538" y="172" width="434" height="10" rx="5" fill="#1e293b"/>
+  <rect x="538" y="172" width="108" height="10" rx="5" fill="url(#barSol)">
+    <animate attributeName="width" from="0" to="108" dur="1.6s" fill="freeze"/>
+  </rect>
+</svg>
