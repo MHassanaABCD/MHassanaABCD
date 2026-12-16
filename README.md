@@ -1,17 +1,18 @@
-<img width="100%" src="https://vercel.app" />
+<div align="center">
 
-<p align="center">
-  <img src="https://demolab.com" alt="Typing SVG" />
-</p>
+# 👋 Hi, I'm Muhammad Hassan
+### 🌐 Front-End Web Developer  •  🐍 Python Developer  •  ⛓️ Blockchain & Solidity Developer
 
-<p align="center">
-  <img src="https://komarev.com" alt="Profile Views" />
-  <a href="https://wa.me"><img src="https://shields.io" /></a>
-  <a href="https://daily.dev"><img src="https://shields.io" /></a>
-  <a href="https://x.com"><img src="https://shields.io" /></a>
-  <a href="https://t.me"><img src="https://shields.io" /></a>
-  <a href="mailto:hassan@example.com"><img src="https://shields.io" /></a>
-</p>
+![Profile Views](https://komarev.com)
+![GitHub followers](https://shields.io)
+
+[![WhatsApp](https://shields.io)](https://wa.me)
+[![daily.dev](https://shields.io)](https://daily.dev)
+[![X](https://shields.io)](https://x.com)
+[![Telegram](https://shields.io)](https://t.me)
+[![Email](https://shields.io)](mailto:hassan@example.com)
+
+</div>
 
 ---
 
@@ -21,9 +22,8 @@
 const muhammadHassan = {
     github: "MHassanaABCD",
     location: "Tando Allahyar, Sindh, Pakistan 🇵🇰",
-    code: ["JavaScript", "TypeScript", "Python", "Solidity", "HTML5", "CSS3"],
-    askMeAbout: ["Front-End Web Apps", "Python Automation", "Smart Contracts", "Print-Ready Canvas Tools"],
-    currentFocus: "Building interactive web tools & decentralized Web3 applications",
+    roles: ["Front-End Web Developer", "Python Developer", "Solidity Smart Contract Dev"],
+    askMeAbout: ["Interactive Web Apps", "Print-Ready Canvas Tools", "Python Bots", "Web3 DApps"],
     openToWork: true
 };
 ```
@@ -32,9 +32,19 @@ const muhammadHassan = {
 
 ### 🛠️ Tech Stack & Tools
 
-<p align="center">
-  <img src="https://skillicons.dev" />
-</p>
+<div align="center">
+
+![HTML5](https://shields.io)
+![CSS3](https://shields.io)
+![JavaScript](https://shields.io)
+![React](https://shields.io)
+![Python](https://shields.io)
+![Solidity](https://shields.io)
+![Ethereum](https://shields.io)
+![Git](https://shields.io)
+![VS Code](https://shields.io)
+
+</div>
 
 ---
 
@@ -49,15 +59,11 @@ const muhammadHassan = {
 
 ---
 
-### 📊 Live GitHub Analytics
+### 📊 Live GitHub Stats
 
-<p align="center">
-  <img height="165" src="https://vercel.app" />
-  <img height="165" src="https://vercel.app" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://demolab.com" alt="GitHub Streak" />
-</p>
+![GitHub Stats](https://vercel.app)
+![Top Languages](https://vercel.app)
 
-<img width="100%" src="https://vercel.app" />
+</div>
