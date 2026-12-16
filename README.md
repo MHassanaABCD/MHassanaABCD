@@ -1,12 +1,9 @@
-# MHassanaABCD <!-- Animated Wave Header Banner -->
 <img width="100%" src="https://vercel.app" />
 
-<!-- Dynamic Typing SVG -->
 <p align="center">
   <img src="https://demolab.com" alt="Typing SVG" />
 </p>
 
-<!-- Profile Views & Social Badges -->
 <p align="center">
   <img src="https://komarev.com" alt="Profile Views" />
   <a href="https://wa.me"><img src="https://shields.io" /></a>
@@ -63,5 +60,4 @@ const muhammadHassan = {
   <img src="https://demolab.com" alt="GitHub Streak" />
 </p>
 
-<!-- Bottom Wave Footer -->
 <img width="100%" src="https://vercel.app" />
