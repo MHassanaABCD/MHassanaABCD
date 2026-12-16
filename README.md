@@ -1,4 +1,4 @@
-# MHassanaABCD-<!-- Animated Wave Header Banner -->
+# MHassanaABCD <!-- Animated Wave Header Banner -->
 <img width="100%" src="https://vercel.app" />
 
 <!-- Dynamic Typing SVG -->
